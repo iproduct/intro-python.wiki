@@ -9,7 +9,7 @@
 ! Due Date
 ! Deliverable
 |- 
-|28 May, 2018 (Mon)
+|28 May, 2018 (Monday)
 
 |Project Summary
 
@@ -21,9 +21,7 @@
 
 === Course Program and Materials ===
 
-# '''[http://iproduct.org/wp-content/uploads/2017/02/UchebnaPrograma_MMT_2017.pdf Multimedia Technologies Course Program [.PDF]]'''
-
-# [https://docs.google.com/document/d/1kyuW5Yd6I43N44dakUqOBM7CscWOdyykmqhEjS3kkHo/edit?usp=sharing Project Evaluation Criteria as .DOCX document in Google Docs (read only)]
+# [http://iproduct.org/wp-content/uploads/2017/02/MMT_Web_Basics.pdf Presentation: Basic Web Concepts, HTTP [PDF,BG]]
 
 
 === Learning Resources: ===
