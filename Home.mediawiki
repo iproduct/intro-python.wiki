@@ -1,0 +1,33 @@
+= Introduction to Programming with Python =
+'''Instructor: Trayan Iliev'''<br>
+'''E-mail: t_iliev@ fmi.uni-sofia.bg'''
+
+=== Important Dates: ===
+{| class="wikitable"
+|- '''Important Dates:'''
+|-
+! Due Date
+! Deliverable
+|- 
+|28 May, 2018 (Mon)
+
+|Project Summary
+
+|- 
+|07 June 2018 (Thursday)
+
+|Final project - required to complete the course
+|}
+
+=== Course Program and Materials ===
+
+# '''[http://iproduct.org/wp-content/uploads/2017/02/UchebnaPrograma_MMT_2017.pdf Multimedia Technologies Course Program [.PDF]]'''
+
+# [https://docs.google.com/document/d/1kyuW5Yd6I43N44dakUqOBM7CscWOdyykmqhEjS3kkHo/edit?usp=sharing Project Evaluation Criteria as .DOCX document in Google Docs (read only)]
+
+
+=== Learning Resources: ===
+# W3C website – [http://w3.org]
+# W3Schhols – [http://www.w3schools.com/]
+# jQuery – [https://jquery.com/]
+# Bootstrap – [http://getbootstrap.com/]
