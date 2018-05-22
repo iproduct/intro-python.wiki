@@ -43,7 +43,7 @@
 
 Максималният брой участници в проекта е четирима. Предложеният план няма да бъде задължителен, а ориентировъчен и ще послужи като основа за следващо доразвиване по време на работата по проекта.
 
-* Примерно Задание 1: [http://iproduct.org/course/mmt/materials/MMT_Assignment_1_Example_v5.pdf "Кратко описание на идеята си за проекта" (.pdf)]    -    [http://iproduct.org/course/mmt/materials/MMT_Assignment_1_template.docx Празен шаблон на документ за Задание 1 (.docx)]
+* Примерно Задание 1: [https://github.com/iproduct/intro-python/blob/master/docs/Assignment_1_Example.docx Assignment 1 - Project Summary (.docx)] (използвайте го като шаблон)
 
 
 === Learning Resources: ===
