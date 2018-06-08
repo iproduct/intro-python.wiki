@@ -22,6 +22,14 @@
 === Course Materials ===
 
 # [http://iproduct.org/wp-content/uploads/2017/02/MMT_Web_Basics.pdf Presentation: Basic Web Concepts, HTTP [PDF,BG]]
+# [https://www.w3schools.com/html/default.asp Tutorial: HTML5 Tutorial by W3Schools]
+# [https://www.w3schools.com/css/default.asp Tutorial: CSS Tutorial by W3Schools]
+# [https://www.w3schools.com/bootstrap/default.asp Tutorial: Bootstrap 3 Tutorial by W3Schools]
+# [https://www.w3schools.com/sql/default.asp Tutorial: SQL Tutorial by W3Schools]
+# [https://www.w3schools.com/html/html_forms.asp Tutorial: HTML Forms Tutorial by W3Schools]
+# [https://www.tutorialspoint.com/flask/index.htm Tutorial: Flask Tutorial by Tutorials Point]
+# [http://flask.pocoo.org/docs/1.0/tutorial/ Tutorial: Official Flask Tutorial]
+# [http://flask.pocoo.org/docs/1.0/ Documentation: Official Flask 1.0 API Documentation]
 
 === Course Projects (in Bulgarian) ===
 
